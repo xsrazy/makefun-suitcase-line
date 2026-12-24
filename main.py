@@ -1,4 +1,5 @@
-"""Write one line spoken by a suitcase after the trip to /output/entry.txt."""
+#!/usr/bin/env python3
+"""Write one line spoken by a suitcase right after the trip."""
 
 import os
 
@@ -6,7 +7,6 @@ LINE = "You sat on me to close me, then acted surprised I came home shaped like 
 
 
 def validate(line):
-    """Check the gate: UTF-8 text, one line, 1-160 characters, not only whitespace."""
     if not isinstance(line, str):
         raise ValueError("entry must be text")
     line.encode("utf-8")
