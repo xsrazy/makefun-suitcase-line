@@ -19,11 +19,15 @@ def validate(line):
     return line
 
 
+def checked_line():
+    return validate(LINE)
+
+
 def main():
-    validate(LINE)
+    line = checked_line()
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
-        f.write(LINE)
+        f.write(line)
     os.chmod("/output/entry.txt", 0o644)
 
 
