@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Deterministic entry: writes the final line exactly as specified.
 """Write one line spoken by a suitcase right after the trip."""
 
 import os
