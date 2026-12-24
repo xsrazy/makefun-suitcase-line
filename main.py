@@ -1,35 +1,32 @@
-#!/usr/bin/env python3
-# Deterministic entry: writes the final line exactly as specified.
-"""Write one line spoken by a suitcase right after the trip."""
+"""Emit the suitcase's single line to the contest output file."""
 
 import os
+from pathlib import Path
 
+# The luggage gets exactly one sentence to defend itself.
 LINE = "You sat on me to close me, then acted surprised I came home shaped like your decisions."
+OUTPUT_PATH = Path("/output/entry.txt")
 
 
-def validate(line):
-    if not isinstance(line, str):
-        raise ValueError("entry must be text")
-    line.encode("utf-8")
-    if not (1 <= len(line) <= 160):
-        raise ValueError("entry must be 1-160 characters")
-    if "\n" in line or "\r" in line:
-        raise ValueError("entry must be one line")
-    if not line.strip():
-        raise ValueError("entry must not be only whitespace")
-    return line
+def check_line(text: str) -> None:
+    """Keep the entry to one printable line within the allowed length."""
+    if "\n" in text or "\r" in text:
+        raise ValueError("entry must be a single line")
+    if not 1 <= len(text) <= 160:
+        raise ValueError("entry length must be between 1 and 160 characters")
 
 
-def checked_line():
-    return validate(LINE)
+def write_entry(text: str, path: Path = OUTPUT_PATH) -> None:
+    """Persist the validated line exactly as authored, byte for byte."""
+    check_line(text)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    # Write bytes directly so no trailing newline sneaks in.
+    path.write_bytes(text.encode("utf-8"))
+    os.chmod(path, 0o644)
 
 
-def main():
-    line = checked_line()
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
-        f.write(line)
-    os.chmod("/output/entry.txt", 0o644)
+def main() -> None:
+    write_entry(LINE)
 
 
 if __name__ == "__main__":
