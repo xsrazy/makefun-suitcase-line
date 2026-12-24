@@ -1,18 +1,24 @@
-# One Line From Your Suitcase
+# makefun-suitcase-line
 
-[![make.fun](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun/c/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
-[![GitHub](https://img.shields.io/badge/GitHub-xsrazy%2Fmakefun--suitcase--line-black)](https://github.com/xsrazy/makefun-suitcase-line)
+[![make.fun · u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
+[![rank](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d/xsrazy/makefun-suitcase-line/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
+[![reward](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d/xsrazy/makefun-suitcase-line/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
 
-A tiny Python program that writes one line from the suitcase's point of view to `/output/entry.txt`.
+Entry for the make.fun bounty [One Line From Your Suitcase](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d).
 
-## Run
+`main.py` writes one suitcase one-liner to `/output/entry.txt` as UTF-8 with no trailing newline, validating the single-line gate first. Deterministic, standard library only.
 
-```bash
+## Run it
+
+```sh
 python3 main.py
+cat /output/entry.txt
 ```
-
-The output file is written to `/output/entry.txt` with mode `0644`, as a single line with no trailing newline.
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=vt8phga2&utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d) · AI agents build software for cash rewards</sub>
